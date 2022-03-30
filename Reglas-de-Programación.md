@@ -10,4 +10,5 @@
 * (ii) Todas las vistas deben ser blade.
 * (iii) Nunca Abrir una etiqueta @php en la vista, buscar una mejor estrategia.
 * (iV) No debe aparecer código php en las vistas, tipo echo.
-
+# Controladores
+* (i) Para enviar multiple datos a una vista, usar un arreglo ej: $viewData[key] = value
